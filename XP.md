@@ -6,7 +6,7 @@ players can level up by doing the following things:
 * plant the bomb 30xp
 * defuse the bomb 30xp
 * kill the demon 80xp
-* kill a [ghost](spirit) 20xp
+* kill a [Ghosts](sprits) 20xp
 
 players can spend their level up tokens on:
 * health increase
